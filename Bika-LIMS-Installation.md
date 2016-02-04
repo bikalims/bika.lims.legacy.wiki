@@ -29,13 +29,14 @@ The most commonly used OS for running Plone and Bika LIMS is Linux, although thi
 
 #### Install the following system packages
 
-You can paste the following command directly into a terminal:
+If you are running Ubuntu 12.04 or later, or Debian Wheezy (or later), you can paste the following directly into a terminal:
 
-    sudo apt-get install build-essential python-dev git-core libffi-dev libpcre3-dev gcc autoconf libtool pkg-config zlib1g-dev libssl-dev libexpat1-dev libxslt1.1 gnuplot libpcre3 libcairo2 libpango1.0-0 libgdk-pixbuf2.0-0
+    sudo apt-get install build-essential gcc python-dev git-core libffi-dev
+    sudo apt-get install libpcre3 libpcre3-dev autoconf libtool pkg-config
+    sudo apt-get install zlib1g-dev libssl-dev libexpat1-dev libxslt1.1
+    sudo apt-get install gnuplot libcairo2 libpango1.0-0 libgdk-pixbuf2.0-0
 
-The version numbers of dependencies are known to be valid in Ubuntu 12.04, 14.04, and Debian Wheezy.  If you use a different distribution or version, you may need to find the versions of these packages which are provided with your system.  The packages may also have slightly different names in different distributions.
-
-The following package list valid for Fedora 22. Similar packages are available and can be installed via "yum" on CentOS and older distributions of Fedora.
+The following package list valid for Fedora 22:
  
     sudo dnf install make automake-1.15-1.fc22.noarch gcc gcc-c++-5.3.1-2.fc22.x86_64
     sudo dnf install kernel-devel-4.3.4-200.fc22.x86_64 gdk-pixbuf2-devel-2.31.6-1.fc22.x86_64
@@ -46,6 +47,9 @@ The following package list valid for Fedora 22. Similar packages are available a
     sudo dnf install openssl-devel-1\:1.0.1k-13.fc22.x86_64 expat-devel-2.1.0-10.fc22.x86_64
     sudo dnf install libxslt-devel-1.1.28-8.fc22.x86_64 gnuplot-5.0.0-8.fc22.x86_64
     sudo dnf install cairo-devel-1.14.2-1.fc22.x86_64 pango-devel-1.36.8-6.fc22.x86_64
+
+Similar packages are available and can be installed via "yum" on CentOS and older distributions of Fedora.  If you use a different distribution, you may need to find the versions of these packages which are provided with your system.
+
 
 #### Download and Install Plone
 
