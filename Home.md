@@ -45,7 +45,7 @@ Bika Lab Systems was established in 2002 (incorporated 2005), identifying a need
 
 ####[![Naralabs](http://naralabs.com/images/naralabs_120.png)](http://naralabs.com)
 
-Naralabs is a company based on Barcelona (Spain), specialized in Laboratory Information Management Systems (LIMS) and offers professional technology services and engineering, such as consulting, implementation, training, system maintenance and technical support.
+[Naralabs](http://naralabs.com) is a company based in Barcelona (Spain), specialized in Laboratory Information Management Systems (LIMS) and offers professional technology services and engineering, such as consulting, implementation, training, system maintenance and technical support.Naralabs actively participates in the Bika Open Source LIMS, both in software design and development tasks, and also offers technical support to the community of users and developers. 
 
 ####[![RIDING BYTES](http://www.ridingbytes.com/media/ridingbytes/ridingbytes_120.png)](http://www.ridingbytes.com)
 
