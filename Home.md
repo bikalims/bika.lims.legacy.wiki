@@ -46,3 +46,7 @@ Bika Lab Systems was established in 2002 (incorporated 2005), identifying a need
 ####[![Naralabs](http://naralabs.com/images/naralabs_120.png)](http://naralabs.com)
 
 Naralabs is a company based on Barcelona (Spain), specialized in Laboratory Information Management Systems (LIMS) and offers professional technology services and engineering, such as consulting, implementation, training, system maintenance and technical support.
+
+####[![RIDING BYTES](http://www.ridingbytes.com/media/ridingbytes/ridingbytes_120.png)](http://www.ridingbytes.com)
+
+[RIDING BYTES](http://www.ridingbytes.com) is a company based in Germany. It provides professional IT services for several Enterprise Open Source Systems, such as the Content Management System [Plone](https://plone.org), the Enterprise Resource Planning System [Odoo](https://odoo.com) or the Laboratory Information Management System [Bika](https://www.bikalims.org). It is specialized in customizing, extending and interfacing these systems into new and existing IT infrastructures, and offers complementary services like mobile application development, administration, consulting and training.
