@@ -5,6 +5,8 @@ You are here: [Home](https://github.com/bikalabs/Bika-LIMS/wiki) · [Changelog](
 
 BL3111 is a bug-fixes release for 3.1.x series (Long Term Support). From this version onwards, new functionalities will be included in 3.2.x, while 3.1.x versions will only include fixes.
 
+[Bika LIMS 3.1.11 package at pypi](https://pypi.python.org/pypi/bika.lims/3.1.11)
+
 ***
 
 ###Before your upgrade
