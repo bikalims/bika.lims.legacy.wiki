@@ -30,7 +30,7 @@ A high quality system that leverages the power and technical simplicity of the P
 - [Configuring a Bika LIMS development environment](https://github.com/bikalabs/Bika-LIMS/wiki/Configuring-a-Bika-LIMS-development-environment)
 - [Translations and localisation](https://github.com/bikalabs/Bika-LIMS/wiki/Translations-and-localisation)
 - [Instrument interfacing](https://github.com/bikalabs/Bika-LIMS/wiki/creating-an-instrument-import-interface)
-- [Creating new Report Templates](https://github.com/bikalabs/Bika-LIMS/wiki/Creating-new-report-templates)
+- Creating new [Report](https://github.com/bikalabs/Bika-LIMS/wiki/Creating-new-report-templates) and [Sticker](https://github.com/bikalabs/bika.lims/wiki/Creating-new-templates-for-sample-stickers) Templates
 - [Connecting Bika LIMS](https://github.com/bikalabs/Bika-LIMS/wiki/BIKA-JSON-API)
 
 ***
