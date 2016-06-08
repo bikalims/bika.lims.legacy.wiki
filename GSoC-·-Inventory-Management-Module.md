@@ -147,7 +147,7 @@ These expired Product Items are immediately cancelled on expiry and not offered 
 >
 > Stock loss alerts, detection and reporting.
 
-####f) Batch control. Defective Batches
+####f) Quality control. Defective Products
 
 **Status: [Resolved](https://jira.bikalabs.com/browse/LIMS-1842)**
 
