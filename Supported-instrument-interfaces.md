@@ -50,6 +50,7 @@ _Items checked have been already developed and will be published in the next rel
 - [ ] [Thermo iCAP 6200 ICP-OES Analyzer](https://jira.bikalabs.com/browse/LIMS-1589)
 - [ ] [Thermo Scientific Phadia 100](https://jira.bikalabs.com/browse/HEALTH-229)
 - [ ] [Varion AA 240FS](https://jira.bikalabs.com/browse/LIMS-1433)
+- [X] [Vista Pro Simultaneous ICP](https://jira.bikalabs.com/browse/LIMS-2268)
 
 
 #### **Bika LIMS 3.1.8**
