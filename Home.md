@@ -10,6 +10,7 @@ A high quality system that leverages the power and technical simplicity of the P
 ### User documentation
 - [Frequently Asked Questions](https://github.com/bikalabs/bika.lims/wiki/Frequently-Asked-Questions)
 - [Bika LIMS user manual](http://demo.bikalabs.com/knowledge-centre/manual/bika-3-user-manual)
+- [Bika LIMS reflex rules manual](https://github.com/bikalabs/bika.lims/wiki/Reflex-rules)
 - [Community resources](https://github.com/bikalabs/bika.lims/wiki/Community)
 - [How to contribute](http://www.bikalims.org/contribute)
 - [Supported Instrument Interfaces](https://github.com/bikalabs/bika.lims/wiki/Supported-instrument-interfaces)
