@@ -9,7 +9,7 @@ You are here: [Home](https://github.com/bikalabs/Bika-LIMS/wiki) · Bika LIMS De
 1. [The master branch](#the-master-branch)
 1. [The develop branch](#the-develop-branch)
 1. [Pull requests](#pull-requests)
-1. [long-life feature branches](#long-life-feature-branches)
+1. [Long-life feature branches](#long-life-feature-branches)
 1. [Project code](#project-code)
 1. [Best practices](#best-practices)
 
