@@ -3,6 +3,10 @@ First install and start supervisor:
     sudo apt-get install supervisor
     /etc/init.d/supervisor start
 
+You should install python 'superlance' package to enable the memory monitor, which will restart zeoclient processes when they grow too large:
+
+    pip install superlance
+
 Then create and edit a new configuration file in /etc/supervisor/conf.d:
 
     sudo vi /etc/supervisor/conf.d/bika.conf
@@ -32,6 +36,10 @@ Insert the following contents into the file, and edit them to suit your needs:
     redirect_stderr=true
     stopwaitsecs=60
     autostart=false
+
+    [eventlistener:zeoclustermemmon]
+    command=memmon -p bika-client1 -p bika-client2 -c -m root
+    events=TICK_60
 
 After editing the config file, you need to run the following command:
 
