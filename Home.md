@@ -19,7 +19,7 @@ A high quality system that leverages the power and technical simplicity of the P
 ### Hosting and Administration
 - [Installing Bika LIMS](https://github.com/bikalabs/bika.lims/wiki/bika.lims-Installation)
 - [Plone in production](http://docs.plone.org/manage/deploying/index.html)
-- [Managing Plone and Bika with Supervisor](https://github.com/bikalabs/bika.lims/wiki/Managing-Plone-and-bika.lims-with-Supervisor)
+- [Managing Plone and Bika with Supervisor](https://github.com/bikalabs/bika.lims/wiki/Managing-Plone-and-Bika-LIMS-with-Supervisor)
 - [Linux + Plone + Bika + nginx + SSL + Varnish + Zeocluster + Supervisor](https://github.com/bikalabs/bika.lims/wiki/simple-Linux-Plone-Bika-nginx-SSL-varnish-zeocluster-supervisor-configuration)
 - [Managing Plone and Bika with Ansible](https://github.com/bikalabs/bika.ansible-playbook)
 
