@@ -4,7 +4,9 @@ You are here: [Home](https://github.com/bikalabs/Bika-LIMS/wiki) · Community
 Please follow Bika 'community' events and developments at [www.bikalims.org](www.bikalims.org).
 
 * Before looking for assistance on a particular problem first consult and check information in the documentation and/or issue tracker and attempt to resolve the problem yourself if possible.
+
 * Provide the maximum amount of details possible
+
 * If you use the mailing lists, please use an understandable and appropriate title in the subject message.
 
 - If you find bugs or have feature requests use the [issue tracker](http://github.com/bikalabs/Bika-LIMS/issues)
