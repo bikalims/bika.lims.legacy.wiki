@@ -9,9 +9,11 @@ Please follow Bika 'community' events and developments at [www.bikalims.org](www
 
 * If you use the mailing lists, please use an understandable and appropriate title in the subject message.
 
-- If you find bugs or have feature requests use the [issue tracker](http://github.com/bikalabs/Bika-LIMS/issues)
+### Issue Tracker
 
-### Community help
+* If you find bugs or have feature requests use the [issue tracker](http://github.com/bikalabs/Bika-LIMS/issues)
+
+### Mailing lists
 
 * [bika-users](https://lists.sourceforge.net/lists/listinfo/bika-users): Mailing list for Bika LIMS users. News about new versions, assistance in finding solutions for technical problems, Bika installation, etc.
 * [bika-developers](http://lists.sourceforge.net/lists/listinfo/bika-developers): Discussions of topics related to software development and architecture design of source code.
@@ -20,9 +22,8 @@ Please follow Bika 'community' events and developments at [www.bikalims.org](www
 
 ### Project repository and downloads
 
-* [Bika LIMS source code](http://github.com/bikalabs/Bika-LIMS): Source code repos of Bika LIMS.
+* [Bika LIMS source code](http://github.com/bikalabs/bika.lims): Source code repos of Bika LIMS.
 * [Bika Health source code](http://github.com/bikalabs/bika.health): Source code repos of Bika Health.
 * [Multi-lingual repos](https://www.transifex.com/projects/p/bika-lims/resource/bika): Currently available translations.
-* [Issues](http://github.com/bikalabs/Bika-LIMS/issues): Issue Tracking System (IST).
 
 For most general duscussion we are using [bikalims.slack.com](https://bikalims.slack.com)].  [Click here](http://slackin.bikalims.org) to join the slack.com team.
