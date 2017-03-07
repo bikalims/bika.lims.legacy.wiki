@@ -26,4 +26,5 @@ Please follow Bika 'community' events and developments at [www.bikalims.org](www
 * [Bika Health source code](http://github.com/bikalabs/bika.health): Source code repos of Bika Health.
 * [Multi-lingual repos](https://www.transifex.com/projects/p/bika-lims/resource/bika): Currently available translations.
 
-For most general duscussion we are using [bikalims.slack.com](https://bikalims.slack.com).  [Click here](http://slackin.bikalims.org) to join the slack.com team.
+For most general duscussion we are using [bikalims.slack.com](https://bikalims.slack.com).
+[Click here](http://slackin.bikalims.org) to join the slack.com team.
