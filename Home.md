@@ -25,8 +25,8 @@ A high quality system that leverages the power and technical simplicity of the P
 
 ### Development documentation
 - [Release cycle](https://github.com/bikalabs/bika.lims/wiki/Release-cycle)
-- [Bika LIMS Developer Guidelines](https://github.com/bikalabs/bika.lims/wiki/bika.lims-Developer-Guidelines)
-- [Developing Bika LIMS](https://github.com/bikalabs/bika.lims/wiki/Developing-bika.lims)
+- [Bika LIMS Developer Guidelines](https://github.com/bikalabs/Bika-LIMS/wiki/Bika-LIMS-Developer-Guidelines)
+- [Developing Bika LIMS](https://github.com/bikalabs/bika.lims/wiki/Developing-Bika-LIMS)
 - [Configuring a Bika LIMS development environment](https://github.com/bikalabs/bika.lims/wiki/Configuring-a-bika.lims-development-environment)
 - [Translations and localisation](https://github.com/bikalabs/bika.lims/wiki/Translations-and-localisation)
 - [Instrument interfacing](https://github.com/bikalabs/bika.lims/wiki/creating-an-instrument-import-interface)
