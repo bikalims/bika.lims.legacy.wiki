@@ -156,7 +156,7 @@ My entire buildout.cfg looks like this so far:
         test.package
 
     develop +=
-        src/test.packagen
+        src/test.package
 
     zcml += 
         test.package
