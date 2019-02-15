@@ -1,3 +1,19 @@
+### Bika LIMS development stops. Long live
+
+## Reports on the passing of Bika Open Source LIMS are premature
+
+# The wiki here, like the repos, are for now maintained for historic purposes only
+
+**Please use the latest Senaite code and documentation**
+
+Bika add-ons to be released, use Senaite as core, and Bika continues to contribute our code to the Senaite repos. Full story: https://www.bikalims.org/news/Bika_LIMS_death_premature.
+
+Thanks, Lemoene
+
+--------------------------8<----------------------------------------------------------------------------
+
+
+
 ### Bika LIMS
 
 <img alt="Bika Health Workflow Diagram" align="right" width="300" src="https://raw.githubusercontent.com/bikalabs/bika.lims/3.1.9/bika/lims/skins/bika/workflow-diagram.png">
