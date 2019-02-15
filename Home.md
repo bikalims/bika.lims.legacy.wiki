@@ -24,16 +24,16 @@ A high quality system that leverages the power and technical simplicity of the P
 **Bika LIMS 3.1.11** · 2016-04-22 · [Read more](https://github.com/bikalabs/bika.lims/wiki/Bika-LIMS-3.1.11)
 
 ### User documentation
-- [Frequently Asked Questions](https://github.com/bikalabs/bika.lims/wiki/Frequently-Asked-Questions)
-- [Bika LIMS user manual](http://demo.bikalabs.com/knowledge-centre/manual/bika-3-user-manual)
-- [Community resources](https://github.com/bikalabs/bika.lims/wiki/Community)
-- [How to contribute](http://www.bikalims.org/contribute)
-- [Supported Instrument Interfaces](https://github.com/bikalabs/bika.lims/wiki/Supported-instrument-interfaces)
-- [Results Import from Spreadsheet](https://github.com/bikalabs/bika.lims/wiki/Results-import-from-spreadsheet)
-- [Import Export Templates](https://github.com/bikalabs/bika.lims/wiki/Import-Export-Templates)
+- [Features and Benefits](https://www.bikalims.org/features_benefits)
+- [Bika LIMS user manual](https://www.bikalims.org/manual)
+- [Community resources](https://www.bikalims.org/support-and-service-provision)
+- [How to contribute](https://www.bikalims.org/support-and-service-provision)
+- [Supported Instrument Interfaces](https://www.bikalims.org/features_benefits/currently-available-bika-senaite-instrument-interfaces#lims)
+- [Professional Services] (https://www.bikalims.org/bika_senaite_professional_services)
+
+
 
 ### Hosting and Administration
-- [Installing Bika LIMS](https://github.com/bikalabs/bika.lims/wiki/bika.lims-Installation)
 - [Plone in production](http://docs.plone.org/manage/deploying/index.html)
 - [Managing Plone and Bika with Supervisor](https://github.com/bikalabs/bika.lims/wiki/Managing-Plone-and-Bika-LIMS-with-Supervisor)
 - [Linux + Plone + Bika + nginx + SSL + Varnish + Zeocluster + Supervisor](https://github.com/bikalabs/bika.lims/wiki/simple-Linux-Plone-Bika-nginx-SSL-varnish-zeocluster-supervisor-configuration)
@@ -63,6 +63,6 @@ Bika Lab Systems was established in 2002 (incorporated 2005), identifying a need
 
 [Naralabs](http://naralabs.com) is a company based in Barcelona (Spain), specialized in Laboratory Information Management Systems (LIMS) and offers professional technology services and engineering, such as consulting, implementation, training, system maintenance and technical support.Naralabs actively participates in the Bika Open Source LIMS, both in software design and development tasks, and also offers technical support to the community of users and developers. 
 
-####[![RIDING BYTES](http://www.ridingbytes.com/media/ridingbytes/ridingbytes_120.png)](http://www.ridingbytes.com)
+####[![Riding Bytes](http://www.ridingbytes.com/media/ridingbytes/ridingbytes_120.png)](http://www.ridingbytes.com)
 
-[RIDING BYTES](http://www.ridingbytes.com) is a company based in Germany. It provides professional IT services for several Enterprise Open Source Systems, such as the Content Management System [Plone](https://plone.org), the Enterprise Resource Planning System [Odoo](https://odoo.com) or the Laboratory Information Management System [Bika](https://www.bikalims.org). It is specialized in customizing, extending and interfacing these systems into new and existing IT infrastructures, and offers complementary services like mobile application development, administration, consulting and training.
+[Riding Bytes](http://www.ridingbytes.com) is a company based in Germany. It provides professional IT services for several Enterprise Open Source Systems, such as the Content Management System [Plone](https://plone.org), the Enterprise Resource Planning System [Odoo](https://odoo.com) or the Laboratory Information Management System [Bika](https://www.bikalims.org). It is specialized in customizing, extending and interfacing these systems into new and existing IT infrastructures, and offers complementary services like mobile application development, administration, consulting and training.
