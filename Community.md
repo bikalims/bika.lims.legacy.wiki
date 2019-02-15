@@ -20,11 +20,5 @@ Please follow Bika 'community' events and developments at [www.bikalims.org](www
 * [bika-design](http://groups.google.com/forum/?hl=en#!forum/bika-design): Distribution list for the discussion of topics related to LIMS design and analysis, for example discussions about lab workflow depending on type of lab, requirement needs analysis, etc.
 * [bika-health](http://groups.google.com/forum/?hl=en#!forum/bika-health): Specific distribution list for Bika LIMS 'Health' version.
 
-### Project repository and downloads
-
-* [Bika LIMS source code](http://github.com/bikalabs/bika.lims): Source code repos of Bika LIMS.
-* [Bika Health source code](http://github.com/bikalabs/bika.health): Source code repos of Bika Health.
-* [Multi-lingual repos](https://www.transifex.com/projects/p/bika-lims/resource/bika): Currently available translations.
-
 For most general duscussion we are using [bikalims.slack.com](https://bikalims.slack.com).
 [Click here](http://slackin.bikalims.org) to join the slack.com team.
