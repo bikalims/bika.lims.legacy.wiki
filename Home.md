@@ -1,18 +1,14 @@
-### Bika LIMS development stops. Long live
-
 ## Reports on the passing of Bika Open Source LIMS are premature
 
-# The wiki here, like the repos, are for now maintained for historic purposes only
+# Currently Maintained for historic purposes only
 
-**Please use the latest Senaite code and documentation**
+## Please use the latest Bika Senaite code
 
-Bika add-ons to be released, use Senaite as core, and Bika continues to contribute our code to the Senaite repos. Full story: https://www.bikalims.org/news/Bika_LIMS_death_premature.
+[Bika Open Source LIMS code is being re-engineered as Senaite](https://www.bikalims.org/news/Bika_LIMS_death_premature) for better maintainability and performance, under  [a more equitable brand and structure](https://www.bikalims.org/blog/whats-in-a-name). The Bika Collective contributes generically acceptable code to the [Senaite repos](https://github.com/senaite), and publishes lab discipline specific releases here as Bika Senaite add-ons.
 
 Thanks, Lemoene
 
---------------------------8<----------------------------------------------------------------------------
-
-
+-------------------------8<----------
 
 ### Bika LIMS
 
