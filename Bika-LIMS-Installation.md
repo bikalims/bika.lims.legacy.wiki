@@ -1,14 +1,10 @@
 --------------------------------------
 
-# This page here, like the rest of the wiki is for now maintained for historic purposes only
+# Currently Maintained for historic purposes only
 
-As per _readme:_
+## Please use the latest Bika Senaite code
 
-**Please use the latest Senaite LIMS code**
-
-Bika continues to contribute our code to the Senaite repos. In future, this repo will be used to host Bika Senaite add-on code.
-
-Story: https://www.bikalims.org/news/Bika_LIMS_death_premature.
+[Bika Open Source LIMS code is being re-engineered as Senaite](https://www.bikalims.org/news/Bika_LIMS_death_premature) for better maintainability and performance, under a more equitable brand structure. The Bika Collective contributes generically acceptable code to the [Senaite repos](https://github.com/senaite), and publishes lab discipline specific releases here as Bika Senaite add-ons.
 
 Thanks, Lemoene
 
