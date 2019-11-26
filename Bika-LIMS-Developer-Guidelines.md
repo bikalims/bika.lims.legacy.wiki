@@ -1,20 +1,14 @@
-You are here: [Home](https://github.com/bikalabs/Bika-LIMS/wiki) · Bika LIMS Developer Guidelines
+### Reports on the passing of Bika Open Source LIMS are premature
 
-***
+## ![Ingozi. Beware. Wakker wees. Bika Open Source LIMS 2020](https://www.bikalims.org/images/icons/alerts/wiki-alert-32) Currently Maintained for historic purposes only
 
-### Bika LIMS development stops. Long live
+### Please use the latest Bika Senaite code
 
-## Reports on the passing of Bika Open Source LIMS are premature
+[Bika Open Source LIMS code is being re-engineered as Senaite](https://www.bikalims.org/news/Bika_LIMS_death_premature) for better maintainability and performance, under  [a more equitable brand and structure](https://www.bikalims.org/blog/whats-in-a-name). The Bika Collective contributes generically acceptable code to the [Senaite repos](https://github.com/senaite), and publishes lab discipline specific releases here as Bika Senaite add-ons.
 
-# The wiki here, like the repos, are for now maintained for historic purposes only
+Thank you for your patience. Team Bika
 
-**Please use the latest Senaite code and documentation**
-
-Bika add-ons to be released, use Senaite as core, and Bika continues to contribute our code to the Senaite repos. Full story: https://www.bikalims.org/news/Bika_LIMS_death_premature.
-
-Thanks, Lemoene
-
---------------------------8<----------------------------------------------------------------------------
+------8<-----------------------------------------------------------------------------------------------------
 
 
 ### Table of Contents
