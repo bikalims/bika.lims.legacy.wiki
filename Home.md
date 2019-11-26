@@ -1,6 +1,6 @@
 ## Reports on the passing of Bika Open Source LIMS are premature
 
-# ![Ingozi. Beware. Wakker wees. Bika Open Source LIMS 2020](https://www.bikalims.org/images/icons/alerts/priority-hi-icon-32-x)Currently Maintained for historic purposes only
+# Currently Maintained for historic purposes only
 
 ## Please use the latest Bika Senaite code
 
