@@ -3,9 +3,10 @@
 # This page here, like the rest of the wiki is for now maintained for historic purposes only
 
 As per _readme:_
-**Please use the latest Senaite LIMS code**. Bika add-ons to be released, use Senaite as core, and Bika continues to contribute our code to the Senaite repos. 
 
-In future, this repo will be used to host Bika Senaite add-on code.
+**Please use the latest Senaite LIMS code**
+
+Bika continues to contribute our code to the Senaite repos. In future, this repo will be used to host Bika Senaite add-on code.
 
 Story: https://www.bikalims.org/news/Bika_LIMS_death_premature.
 
