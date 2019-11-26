@@ -4,7 +4,7 @@
 
 ## Please use the latest Bika Senaite code
 
-[Bika Open Source LIMS code is being re-engineered as Senaite](https://www.bikalims.org/news/Bika_LIMS_death_premature) for better maintainability and performance, under a more equitable brand structure. The Bika Collective contributes generically acceptable code to the [Senaite repos](https://github.com/senaite), and publishes lab discipline specific releases here as Bika Senaite add-ons.
+[Bika Open Source LIMS code is being re-engineered as Senaite](https://www.bikalims.org/news/Bika_LIMS_death_premature) for better maintainability and performance, under  [a more equitable brand and structure](https://www.bikalims.org/blog/whats-in-a-name). The Bika Collective contributes generically acceptable code to the [Senaite repos](https://github.com/senaite), and publishes lab discipline specific releases here as Bika Senaite add-ons.
 
 Thanks, Lemoene
 
