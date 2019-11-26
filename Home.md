@@ -1,10 +1,10 @@
 ## Reports on the passing of Bika Open Source LIMS are premature
 
-# Currently Maintained for historic purposes only
+# ![Ingozi. Beware. Wakker wees. Bika Open Source LIMS 2020](https://www.bikalims.org/images/icons/alerts/amber-alert-icon-32) Currently Maintained for historic purposes only
 
 ## Please use the latest Bika Senaite code
 
-![Ingozi. Beware. Wakker wees. Bika Open Source LIMS 2020](https://www.bikalims.org/images/icons/alerts/priority-hi-icon-32-x)  [Bika Open Source LIMS code is being re-engineered as Senaite](https://www.bikalims.org/news/Bika_LIMS_death_premature) for better maintainability and performance, under  [a more equitable brand and structure](https://www.bikalims.org/blog/whats-in-a-name). The Bika Collective contributes generically acceptable code to the [Senaite repos](https://github.com/senaite), and publishes lab discipline specific releases here as Bika Senaite add-ons.
+[Bika Open Source LIMS code is being re-engineered as Senaite](https://www.bikalims.org/news/Bika_LIMS_death_premature) for better maintainability and performance, under  [a more equitable brand and structure](https://www.bikalims.org/blog/whats-in-a-name). The Bika Collective contributes generically acceptable code to the [Senaite repos](https://github.com/senaite), and publishes lab discipline specific releases here as Bika Senaite add-ons.
 
 Thanks, Lemoene
 
