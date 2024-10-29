@@ -1,1 +1,1 @@
-[Wiki]( https://github.com/bikalabs/Bika-LIMS/wiki ) · [Repos]( https://github.com/bikalims ) · [Issue Tracker]( https://jira.bikalabs.com/secure/Dashboard.jspa ) · [Community]( https://www.bikalims.org/ )
+[Repos]( https://github.com/bikalims ) · [Issue Tracker]( https://bika.atlassian.net/jira/dashboards/10000 ) · [Community]( https://www.bikalims.org/ )
