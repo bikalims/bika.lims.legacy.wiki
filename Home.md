@@ -54,11 +54,3 @@ A high quality system that leverages the power and technical simplicity of the P
 ### [Bika Lab Systems](http://bikalabs.com)
 
 Bika Lab Systems was established in 2002 (incorporated 2005), identifying a need for affordable and easy to use information systems and instrument interfaces for small and medium size laboratories, functional out of the box and customisable to requirements. Bika Lab Systems co-ordinates the Bika open source LIMS project, and is committed to keeping the Bika LIMS code freely available and maintaining effective organisational support.
-
-### [Naralabs](http://naralabs.com)
-
-[Naralabs](http://naralabs.com) is a company based in Barcelona (Spain), specialized in Laboratory Information Management Systems (LIMS) and offers professional technology services and engineering, such as consulting, implementation, training, system maintenance and technical support.Naralabs actively participates in the Bika Open Source LIMS, both in software design and development tasks, and also offers technical support to the community of users and developers. 
-
-### [Riding Bytes](http://www.ridingbytes.com)
-
-[Riding Bytes](http://www.ridingbytes.com) is a company based in Germany. It provides professional IT services for several Enterprise Open Source Systems, such as the Content Management System [Plone](https://plone.org), the Enterprise Resource Planning System [Odoo](https://odoo.com) or the Laboratory Information Management System [Bika](https://www.bikalims.org). It is specialized in customizing, extending and interfacing these systems into new and existing IT infrastructures, and offers complementary services like mobile application development, administration, consulting and training.
