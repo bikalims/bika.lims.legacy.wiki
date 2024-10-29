@@ -21,3 +21,5 @@ For most general discussion we are using [bikalims.slack.com](https://bikalims.s
 [Bika Mail archives](https://us1.campaign-archive.com/home/?u=49739ec2b8a98336441051078&id=9000eec04d)
 
 [Subscribe](http://eepurl.com/hrI0nD)
+
+### [User Manua](https://www.bikalims.org/manual)
