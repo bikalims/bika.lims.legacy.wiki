@@ -7,18 +7,17 @@ Please follow Bika 'community' events and developments at [www.bikalims.org](www
 
 * Provide the maximum amount of details possible
 
-* If you use the mailing lists, please use an understandable and appropriate title in the subject message.
-
 ### Issue Tracker
 
-* If you find bugs or have feature requests use the [issue tracker](http://github.com/bikalabs/Bika-LIMS/issues)
+* If you find bugs or have feature requests use the [issue tracker](https://bika.atlassian.net/jira/dashboards/10000)
 
 ### Mailing lists
 
-* [bika-users](https://lists.sourceforge.net/lists/listinfo/bika-users): Mailing list for Bika LIMS users. News about new versions, assistance in finding solutions for technical problems, Bika installation, etc.
-* [bika-developers](http://lists.sourceforge.net/lists/listinfo/bika-developers): Discussions of topics related to software development and architecture design of source code.
-* [bika-design](http://groups.google.com/forum/?hl=en#!forum/bika-design): Distribution list for the discussion of topics related to LIMS design and analysis, for example discussions about lab workflow depending on type of lab, requirement needs analysis, etc.
-* [bika-health](http://groups.google.com/forum/?hl=en#!forum/bika-health): Specific distribution list for Bika LIMS 'Health' version.
-
-For most general duscussion we are using [bikalims.slack.com](https://bikalims.slack.com).
+For most general discussion we are using [bikalims.slack.com](https://bikalims.slack.com).
 [Click here](http://slackin.bikalims.org) to join the slack.com team.
+
+### Newsletter
+
+[Bika Mail archives](https://us1.campaign-archive.com/home/?u=49739ec2b8a98336441051078&id=9000eec04d)
+
+[Subscribe](http://eepurl.com/hrI0nD)
