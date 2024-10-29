@@ -22,4 +22,6 @@ For most general discussion we are using [bikalims.slack.com](https://bikalims.s
 
 [Subscribe](http://eepurl.com/hrI0nD)
 
-### [User Manua](https://www.bikalims.org/manual)
+### [User Manual](https://www.bikalims.org/manual)
+
+### [Installation Manual](https://github.com/bikalims/bika.documentation/blob/main/docs/BikaSenaiteServerIntroduction.md)
