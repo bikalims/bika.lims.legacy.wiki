@@ -1,13 +1,8 @@
-[**Home**](http://github.com/bikalabs/Bika-LIMS/wiki)
-
-[**GSoC 2015 Ideas list**](https://github.com/bikalabs/Bika-LIMS/wiki/GSoC-2015#ideas-list)
-
 [**Bika OS LIMS Collective**](http://www.bikalims.org)
 
 **User Documentation**
-* [Bika LIMS User Manual](http://demo.bikalabs.com/knowledge-centre/manual/bika-3-user-manual)
-* [Releases Changelog](https://github.com/bikalabs/Bika-LIMS/wiki/Changelog)
-* [Community](https://github.com/bikalabs/Bika-LIMS/wiki/Community)
+* [Bika LIMS User Manual](https://www.bikalims.org/manual)
+
 * [How to Contribute](https://github.com/bikalabs/Bika-LIMS/wiki/Contribute)
 * [Supported Instruments](https://github.com/bikalabs/Bika-LIMS/wiki/Supported-instrument-interfaces)
 * [Results Import from Spreadsheet](https://github.com/bikalabs/Bika-LIMS/wiki/Results-import-from-spreadsheet)
@@ -30,5 +25,3 @@
 
 **Professional Service Providers**
 * [Bika Lab Systems](http://www.bikalabs.com)
-* [Naralabs](http://naralabs.com)
-* [RIDING BYTES](http://www.ridingbytes.com)
