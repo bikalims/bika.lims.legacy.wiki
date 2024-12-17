@@ -3,12 +3,8 @@
 **User Documentation**
 * [Bika LIMS User Manual](https://www.bikalims.org/manual)
 
-* [Supported Instruments](https://github.com/bikalabs/Bika-LIMS/wiki/Supported-instrument-interfaces)
-* [Results Import from Spreadsheet](https://github.com/bikalabs/Bika-LIMS/wiki/Results-import-from-spreadsheet)
-* [Analysis Requests Import Templates](https://github.com/bikalabs/Bika-LIMS/wiki/Analysis-Requests-Import-Templates)
-
 **Hosting and Administration**
-* [Installing Bika LIMS](https://github.com/bikalabs/Bika-LIMS/wiki/Bika-LIMS-Installation)
+* [Installing Bika LIMS](https://github.com/bikalims/bika.documentation/blob/main/docs/BikaSenaiteServerIntroduction.md)
 * [Plone in production](http://docs.plone.org/manage/deploying/index.html)
 * [Managing Bika with Supervisor](https://github.com/bikalabs/Bika-LIMS/wiki/Managing-Plone-and-Bika-LIMS-with-Supervisor)
 
