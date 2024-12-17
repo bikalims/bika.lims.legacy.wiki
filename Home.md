@@ -2,50 +2,11 @@
 
 ### Please use the latest Bika Senaite code
 
-[Bika Open Source LIMS code is being re-engineered as Senaite](https://www.bikalims.org/news/Bika_LIMS_death_premature) for better maintainability and performance, under  [a more equitable brand and structure](https://www.bikalims.org/blog/whats-in-a-name). The Bika Collective contributes generically acceptable code to the [Senaite repos](https://github.com/senaite), and publishes lab discipline specific releases here as Bika Senaite add-ons.
+[Bika Open Source LIMS code was re-engineered as Senaite](https://www.bikalims.org/news/Bika_LIMS_death_premature) for better maintainability and performance, under [a more equitable brand and structure](https://www.bikalims.org/blog/whats-in-a-name).
 
-Thank you for your patience. Team Bika
+The Bika Collective contributes generically acceptable code to the [Senaite repos](https://github.com/senaite), and publishes lab discipline specific releases here as Bika Senaite add-ons.
 
-------8<-----------------------------------------------------------------------------------------------------
-
-### Bika LIMS
-
-<img alt="Bika Health Workflow Diagram" align="right" width="300" src="https://raw.githubusercontent.com/bikalabs/bika.lims/3.1.9/bika/lims/skins/bika/workflow-diagram.png">
-
-A high quality system that leverages the power and technical simplicity of the Python programming language and the versatility and security provided by Plone as a robust Laboratory Information Management System (LIMS) that can be adapted and implemented in any laboratory, from small to large research and hospital laboratories.
-
-### Current release
-**Bika LIMS 3.1.11** · 2016-04-22 · [Read more](https://github.com/bikalabs/bika.lims/wiki/Bika-LIMS-3.1.11)
-
-### User documentation
-- [Features and Benefits](https://www.bikalims.org/features_benefits)
-- [Bika LIMS user manual](https://www.bikalims.org/manual)
-- [Community resources](https://www.bikalims.org/support-and-service-provision)
-- [How to contribute](https://www.bikalims.org/support-and-service-provision)
-- [Supported Instrument Interfaces](https://www.bikalims.org/features_benefits/currently-available-bika-senaite-instrument-interfaces#lims)
-- [Professional Services](https://www.bikalims.org/bika_senaite_professional_services)
-
-
-
-### Hosting and Administration
-- [Plone in production](http://docs.plone.org/manage/deploying/index.html)
-- [Managing Plone and Bika with Supervisor](https://github.com/bikalabs/bika.lims/wiki/Managing-Plone-and-Bika-LIMS-with-Supervisor)
-- [Linux + Plone + Bika + nginx + SSL + Varnish + Zeocluster + Supervisor](https://github.com/bikalabs/bika.lims/wiki/simple-Linux-Plone-Bika-nginx-SSL-varnish-zeocluster-supervisor-configuration)
-- [Managing Plone and Bika with Ansible](https://github.com/bikalabs/bika.ansible-playbook)
-
-### Development documentation
-- [Release cycle](https://github.com/bikalabs/bika.lims/wiki/Release-cycle)
-- [Bika LIMS Developer Guidelines](https://github.com/bikalabs/Bika-LIMS/wiki/Bika-LIMS-Developer-Guidelines)
-- [Developing Bika LIMS](https://github.com/bikalabs/bika.lims/wiki/Developing-Bika-LIMS)
-- [Configuring a Bika LIMS development environment](https://github.com/bikalabs/bika.lims/wiki/Configuring-a-bika.lims-development-environment)
-- [Translations and localisation](https://github.com/bikalabs/bika.lims/wiki/Translations-and-localisation)
-- [Instrument interfacing](https://github.com/bikalabs/bika.lims/wiki/creating-an-instrument-import-interface)
-- Creating new [Report](https://github.com/bikalabs/bika.lims/wiki/Creating-new-report-templates) and [Sticker](https://github.com/bikalabs/bika.lims/wiki/Creating-new-templates-for-sample-stickers) Templates
-- [Connecting Bika LIMS](https://github.com/bikalabs/bika.lims/wiki/BIKA-JSON-API)
-
-***
-
-### Professional Bika Service Providers
+### Primary Sponsor and Professional Bika Service Provider
 
 **If you need assistance with your Bika LIMS implementation or professional advice.**
 
